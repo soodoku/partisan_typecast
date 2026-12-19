@@ -1,0 +1,28 @@
+# Generated from https://github.com/soodoku/soodoku.github.io/blob/main/research/catalog.json
+# Edit the catalog, not this file.
+cff-version: 1.2.0
+message: If you use these materials, please cite the paper.
+title: "Replication materials for: Typecast: A Routine Mental Shortcut Causes Party Stereotyping"
+authors:
+  - given-names: "Doug"
+    family-names: "Ahler"
+  - given-names: "Gaurav"
+    family-names: "Sood"
+repository-code: "https://github.com/soodoku/partisan_typecast"
+url: "https://gsood.com/research/typecast-a-routine-mental-shortcut-causes-party-stereotyping/"
+preferred-citation:
+  type: article
+  title: "Typecast: A Routine Mental Shortcut Causes Party Stereotyping"
+  authors:
+    - given-names: "Doug"
+      family-names: "Ahler"
+    - given-names: "Gaurav"
+      family-names: "Sood"
+  journal: "Political Behavior"
+  volume: "45"
+  issue: "4"
+  start: "1581"
+  end: "1607"
+  year: 2023
+  doi: "10.1007/s11109-022-09780-8"
+  url: "https://doi.org/10.1007/s11109-022-09780-8"
